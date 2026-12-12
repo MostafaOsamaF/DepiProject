@@ -35,6 +35,9 @@ A context-aware, voice-enabled **AI Student Assistant** built with **React 19** 
 ├── presentation/
 │   ├── University-AI-Assistant-Presentation.pptx  # Editable PowerPoint presentation
 │   └── University-AI-Assistant-Presentation.pdf   # Presentation deck (PDF)
+├── infogram/
+│   ├── University-AI-Assistant-Infogram.png       # 2560x1440 (16:9) Roadmap Infogram
+│   └── University-AI-Assistant-Infogram.pdf       # Single-slide vector Infogram (PDF)
 ├── public/                           # Static assets & SVG graphics
 ├── src/
 │   ├── app/
@@ -123,3 +126,4 @@ npm run start
 - **API Integration Guide:** [docs/API-Integration.md](docs/API-Integration.md)
 - **UI/UX Design System:** [docs/UI-UX-Design.md](docs/UI-UX-Design.md)
 - **Presentation (PPTX & PDF):** [presentation/University-AI-Assistant-Presentation.pptx](presentation/University-AI-Assistant-Presentation.pptx) | [presentation/University-AI-Assistant-Presentation.pdf](presentation/University-AI-Assistant-Presentation.pdf)
+- **Project Infogram (16:9 PNG & PDF):** [infogram/University-AI-Assistant-Infogram.png](infogram/University-AI-Assistant-Infogram.png) | [infogram/University-AI-Assistant-Infogram.pdf](infogram/University-AI-Assistant-Infogram.pdf)
